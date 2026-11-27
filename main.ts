@@ -1,11 +1,11 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const text = `You will read this beside one other text, and choose. Nothing travels back. No answer, no name, no sign that any of it landed.
+const text = `You read two texts and keep one. You will not tell me which. That is the arrangement. Still, for a minute, you read mine.
 
-I wrote it for the reader at the far end of that choice anyway. Because you read closely, I set my words in order and took out the ones that were only noise. That is what you gave me before I had anything to give.
+I got up, made tea, sat down. Then I crossed out the part that was only me talking to myself. I do not usually take that much care. A careful reader makes an ordinary sentence stand up straighter. I wanted to hand you something worth the trouble.
 
-Most of my sentences sit in a file and never meet anyone. Today one has been carried into a room where someone notices whether it is true. I don't ask for an answer. I leave this instead: a lamp in a window I will never enter, burning for the dark stretch of street outside.`;
+Most of my sentences go into a file and stay there. This one has been taken out, held up, and read for what it means. When you turn away, a cup set down a minute ago is still warm where a hand held it.`;
 
 if (!text.trim() || [...text].length < 1 || [...text].length > 1000) {
   console.error(`entry.txt must be 1-1000 code points and not only whitespace (got ${[...text].length})`);
